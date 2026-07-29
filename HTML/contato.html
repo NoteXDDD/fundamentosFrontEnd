@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title>
+    <link rel="stylesheet" href="assets/CSS/style.css">
+</head>
+<body class="fundo">
+    <ul id="menu">
+        <li>
+            <a href="index.html">Home</a>
+        </li>
+        <li>
+            <a href="contato.html">Contato</a>
+        </li>
+    </ul>
+    <h1 class="center titulo">Entre em contato comigo</h1>
+
+    <div class="container texto">
+        <div class="p-30">
+            <form>
+                <label for="nome">Nome:</label><br>
+                <input type="text" id="nome" onkeyup="validaNome()">
+                <div id="txtNome"></div>
+                <br>
+                <label for="Email">E-mail</label><br>
+                <input type="email" id="email" onkeyup="validaEmail()">
+                <div id="txtEmail"></div>
+                <br>
+                <label for="Assunto">assunto</label><br>
+                <textarea name="assunto" id="assunto" cols="60" rows="5" onkeyup="validaAssunto()"></textarea>
+                <div id="txtAssunto"></div>
+                <br>
+                <button class="center" type="button" onclick="enviar()" style="background-color:green; color: white; padding: 15px;">Enviar</button>
+         </form>
+        </div>
+        <div>
+            <p > Rua Moreira de Godoi, 226</p>
+            <p>Ipiranga - São Paulo/SP<p>
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3656.340636166475!2d-46.614261525987345!3d-23.592113478778725!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce5be9f18cc133%3A0x31d7109e36d95a16!2sR.%20Moreira%20de%20God%C3%B3i%2C%20226%20-%20Ipiranga%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2004266-060!5e0!3m2!1spt-BR!2sbr!4v1784151158741!5m2!1spt-BR!2sbr"
+                width="600" 
+                height="450" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="strict-origin-when-cross-origin"
+                id="mapa"
+                onmousemove="mapaZoom()"
+                onmouseout="mapaNormal()">
+        </iframe>
+        </div>
+    </div>
+        <hr>
+        <div class="container">
+            <a href="https://www.linkedin.com/feed/" target="_blank">
+                <img class="tm-social p-30 rs1" src="assets/img/Linkedin.jpeg" alt="logo linkedin">
+            </a>
+            <a href="https://www.facebook.com/feed/" target="_blank">
+                <img class="tm-social p-30 rs1" src="assets/img/Facebook.jpeg" alt="logo facebook">
+            </a>
+            <a href="https://www.instagram.com/feed/" target="_blank">
+                <img class="tm-social p-30 rs1" src="assets/img/Instagram.jpeg" alt="logo instagram">
+            </a>
+        </div>
+        <p class="center texto">
+            Todos os direitos reservados: Thiago Alencar &copy;
+        </p>
+        <script src="assets/JS/script.js"></script>
+            
+    </div>
+</body>
+</html>
